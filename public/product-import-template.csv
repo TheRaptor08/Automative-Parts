@@ -1,0 +1,5 @@
+code,name,category,pcs_per_box,selling_price_box,selling_price_piece,purchase_price_box,min_stock_pcs,opening_boxes,opening_loose_pcs,vehicle_type,compatibility,barcode,description
+2W-BS-001,Brake Shoe Set,2W,10,1450,155,1100,20,3,5,Motorcycle,"Splendor, Passion",,
+2W-SP-001,Spark Plug,2W,10,900,95,700,30,6,0,Scooter,"Activa, Jupiter, Access",8901234567890,
+4W-OF-001,Oil Filter,4W,12,2400,210,1800,12,2,0,Hatchback,"Swift, Baleno",,
+MT-EO-001,Engine Oil 1L,MT,12,4200,360,3500,24,2,6,Motorcycle,All 4-stroke bikes,,
